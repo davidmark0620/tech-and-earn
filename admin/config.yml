@@ -1,0 +1,38 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "content"
+    label: "Website Content"
+    files:
+      - name: "articles"
+        label: "Articles"
+        file: "content/articles.json"
+        format: "json"
+        fields:
+          - label: "Articles"
+            name: "articles"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Category", name: "category", widget: "select", options: ["Online Earning", "Technology", "Web Development", "Cyber Safety", "Mobile Tips", "Digital Skills"] }
+              - { label: "Publication Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - { label: "Short Description", name: "description", widget: "text" }
+              - { label: "Cover Image URL", name: "image", widget: "string", required: false }
+              - { label: "Article Content", name: "content", widget: "markdown" }
+      - name: "settings"
+        label: "Site Settings"
+        file: "content/settings.json"
+        format: "json"
+        fields:
+          - { label: "Website Name", name: "siteName", widget: "string" }
+          - { label: "Tagline", name: "tagline", widget: "string" }
+          - { label: "Contact Email", name: "email", widget: "string" }
+          - { label: "WhatsApp Number (international digits only)", name: "whatsapp", widget: "string" }
+          - { label: "About the Website", name: "about", widget: "text" }

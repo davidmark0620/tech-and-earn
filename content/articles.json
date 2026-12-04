@@ -1,0 +1,52 @@
+{
+  "articles": [
+    {
+      "title": "How to Start Online Earning: A Beginner’s Roadmap",
+      "category": "Online Earning",
+      "date": "2026-12-04",
+      "description": "A realistic first-step guide to building useful digital skills and finding legitimate online work.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85",
+      "content": "Starting online takes learning, practice and patience. There is no guaranteed shortcut to income.\\n\\n**1. Choose one skill.** Consider writing, graphic design, web development, video editing, virtual assistance or data analysis.\\n\\n**2. Learn the basics.** Use reputable free lessons and practise with small projects.\\n\\n**3. Build a portfolio.** Show examples of what you can do, even if they are personal practice projects.\\n\\n**4. Find genuine opportunities.** Research clients and platforms carefully. Never pay a stranger who promises guaranteed work or income.\\n\\n**5. Improve steadily.** Ask for feedback, communicate professionally and keep track of your progress.\\n\\nYour results depend on your skills, effort, market demand and many other factors."
+    },
+    {
+      "title": "Essential Digital Skills Worth Learning",
+      "category": "Technology",
+      "date": "2026-12-04",
+      "description": "Explore practical technology skills that can support study, work and future opportunities.",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+      "content": "Digital skills are useful in many fields. Start with the basics:\\n\\n- **Computer and internet basics:** files, email, online safety and collaboration.\\n- **Content creation:** clear writing, simple graphics and responsible video editing.\\n- **Web fundamentals:** HTML, CSS and JavaScript.\\n- **Spreadsheets:** formulas, sorting, charts and clean data.\\n- **Cybersecurity awareness:** strong unique passwords, two-factor authentication and scam recognition.\\n\\nPick one area that interests you and practise consistently. A small finished project is often more useful than collecting many unfinished courses."
+    },
+    {
+      "title": "How to Protect Your Accounts Online",
+      "category": "Cyber Safety",
+      "date": "2026-12-04",
+      "description": "Simple habits to reduce the risk of account theft, phishing and data loss.",
+      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1200&q=85",
+      "content": "Protecting your online accounts starts with a few repeatable habits.\\n\\n1. Use a unique password for every important account and store them in a trusted password manager.\\n2. Turn on two-factor authentication wherever available.\\n3. Never share one-time passcodes, recovery codes or passwords.\\n4. Check website addresses before signing in. Be suspicious of urgent messages and unexpected attachments.\\n5. Keep your phone, browser and apps updated.\\n6. Back up important files.\\n\\nIf you think an account is compromised, use the service’s official recovery page and change passwords from a trusted device."
+    },
+    {
+      "title": "Build Your First Simple Website",
+      "category": "Web Development",
+      "date": "2026-12-04",
+      "description": "Understand the basic building blocks behind a website and how to publish a first project.",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
+      "content": "Most simple websites use three core technologies.\\n\\n- **HTML** gives the page its structure and content.\\n- **CSS** controls layout, colours, spacing and responsive design.\\n- **JavaScript** adds interaction, such as menus, search and dynamic content.\\n\\nBegin with a one-page project: add a heading, a short introduction, a few sections and a contact link. Test it on a phone and desktop before publishing. Keep the content original, accessible and easy to navigate."
+    },
+    {
+      "title": "Spot Common Online Earning Scams",
+      "category": "Online Earning",
+      "date": "2026-12-04",
+      "description": "Warning signs to check before accepting a job, paying a fee or sharing personal information.",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=85",
+      "content": "Be cautious when an offer promises unusually high pay for little effort. Other warning signs include upfront fees to unlock a job, pressure to act immediately, requests for passwords or OTPs, vague company details and payment through unusual channels.\\n\\nVerify the organisation independently, read platform terms and keep communication on trusted channels. Never send money or sensitive documents just because someone claims a job is guaranteed."
+    },
+    {
+      "title": "Make Your Smartphone More Secure",
+      "category": "Mobile Tips",
+      "date": "2026-12-04",
+      "description": "Practical settings and habits that help keep your phone and personal information safer.",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1200&q=85",
+      "content": "A few settings can make a meaningful difference. Use a strong screen lock, install operating-system updates, review app permissions and remove apps you no longer use. Download apps from official stores, enable device-finding features and back up important photos and documents. Avoid unknown links and public charging accessories you do not trust."
+    }
+  ]
+}
